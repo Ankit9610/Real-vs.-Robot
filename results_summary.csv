@@ -1,0 +1,5 @@
+,perplexity,perplexity,burstiness,burstiness,polarity,polarity,subjectivity,subjectivity
+,mean,std,mean,std,mean,std,mean,std
+label,,,,,,,,
+AI,16.953,15.242,0.316,0.085,0.17,0.099,0.528,0.087
+Human,44.573,28.47,0.43,0.115,0.151,0.098,0.492,0.069
